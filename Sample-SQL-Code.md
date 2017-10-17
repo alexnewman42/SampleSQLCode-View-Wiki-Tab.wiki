@@ -1,3 +1,6 @@
+This query returns warranty and location information from the database.
+
+
 SELECT 
    computers.name AS `Computer Name`,
    plugin_warrantymaster_aux.PurchaseDate,
